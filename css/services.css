@@ -1,0 +1,116 @@
+.services {
+    position: relative;
+    overflow-x: clip;
+    padding-block: 64px;
+
+    &::before {
+        position: absolute;
+        z-index: -2;
+        content: '';
+        top: 0;
+        left: 0;
+        width: 100vw;
+        border-radius: 50%;
+        transform-origin: bottom;
+        transform: scale(4);
+        height: 100%;
+        background: var(--color-purple-100);
+    }
+
+
+    .container_services {
+        display: flex;
+        gap: 32px;
+        flex-direction: column;
+
+        .content_services {
+            text-align: center;
+            /* flex */
+            display: flex;
+            gap: 24px;
+            align-items: center;
+            flex-direction: column;
+
+            .number_services {
+                width: 48px;
+                height: 48px;
+                border-radius: 50%;
+                border: 1px solid var(--color-purple-500);
+
+                /* flex */
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                p {
+                    font-size: 1.25rem;
+                    color: var(--color-purple-900);
+                    font-family: "Fraunces", serif;
+                }
+            }
+
+            .info_services {
+                /* flex */
+                display: flex;
+                gap: 1rem;
+                align-items: center;
+                flex-direction: column;
+
+                .title_services {
+                    font-size: var(--title-title-services);
+                    color: var(--color-purple-900);
+                    line-height: 29px
+                }
+
+                .description_services {
+                    line-height: 29px;
+                    color: var(--color-purple-900);
+                    font-size: var(--text-services);
+                }
+            }
+        }
+    }
+}
+
+
+@media (width >=48rem) {
+    .services {
+        .container_services {
+            .content_services {
+                align-items: center;
+                gap: 56px;
+                flex-direction: row;
+
+                .info_services {
+                    text-align: left;
+                    width: calc(100% - 104px);
+                    /* flex */
+                    align-items: start;
+                    gap: 28px;
+                }
+            }
+        }
+    }
+}
+
+@media (width >=75rem) {
+    .services {
+        padding-block: 88px 144px;
+
+        .container_services {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+
+            .content_services {
+                flex-direction: column;
+
+                .info_services {
+                    text-align: center;
+                    width: 100%;
+                    /* flex */
+                    align-items: center;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,101 @@
+header {
+    position: relative;
+    overflow: hidden;
+    overflow-x: clip;
+    padding-block: 32px 0;
+
+    &::before {
+        position: absolute;
+        z-index: -1;
+        content: '';
+        top: 0;
+        left: 0;
+        width: 100vw;
+        border-radius: 50%;
+        transform-origin: bottom;
+        transform: scale(4);
+        height: var(--height-curve);
+        background: var(--color-purple-900);
+    }
+
+    .container_header {
+        position: relative;
+        /* flex */
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+
+        .content_header {
+            position: relative;
+            width: 100%;
+            /* flex */
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            a {
+                text-align: center;
+                color: var(--color-white);
+                font-weight: 500;
+                line-height: 33px;
+                font-size: var(--a);
+                border-bottom: 2px solid var(--color-green);
+
+                &:hover {
+                    color: var(--color-green);
+                }
+            }
+        }
+
+        .content_hero {
+            position: relative;
+            width: 100%;
+            padding-block: 56px 0;
+
+            /* flex */
+            display: flex;
+            gap: var(--gap-hero-img);
+            flex-direction: column;
+
+            .info_hero {
+                position: relative;
+                width: var(--width-hero);
+                margin: auto;
+                text-align: center;
+                /* flex */
+                display: flex;
+                gap: 40px;
+                align-items: center;
+                flex-direction: column;
+
+                .title_hero {
+                    position: relative;
+                    padding-inline: 20px;
+                    font-weight: 500;
+                    line-height: 100%;
+                    color: var(--color-white);
+                    font-size: var(--title-hero);
+
+                    span {
+                        position: relative;
+
+                        &::after {
+                            position: absolute;
+                            content: '';
+                            bottom: 4px;
+                            left: 0;
+                            width: 100%;
+                            height: 3px;
+                            background: var(--color-green);
+                        }
+                    }
+                }
+            }
+
+            img {
+                margin: auto;
+                width: var(--width-hero-img);
+            }
+        }
+    }
+}

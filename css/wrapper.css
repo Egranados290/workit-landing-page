@@ -1,0 +1,4 @@
+.wrapper {
+    width: var(--width-wrapper);
+    margin: auto;
+}

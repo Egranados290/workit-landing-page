@@ -1,0 +1,32 @@
+footer {
+    position: relative;
+    padding: 80px;
+
+    .container_footer {
+        /* flex */
+        display: flex;
+        gap: 56px;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+
+        .social {
+            display: flex;
+            gap: 28px;
+            align-items: center;
+
+            svg path {
+                &:hover {
+                    fill: var(--color-purple-900);
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+}
+
+@media (width >=72.125rem) {
+    footer {
+        padding: 112px 0;
+    }
+}

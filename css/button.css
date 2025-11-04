@@ -1,0 +1,20 @@
+.btn_learn {
+    position: relative;
+    padding: 12px 32px;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 29px;
+    letter-spacing: 0;
+    color: var(--color-purple-900);
+    background: var(--color-green);
+    transition: all .7s ease;
+    border: 2px solid transparent;
+
+    &:hover {
+        cursor: pointer;
+        background: none;
+        color: var(--color-white);
+        box-shadow: 0 80px 0 var(--color-purple-900) inset;
+        border: 2px solid var(--color-green);
+    }
+}
